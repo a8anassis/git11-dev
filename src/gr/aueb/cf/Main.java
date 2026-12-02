@@ -9,8 +9,10 @@ public class Main {
         int a = 10;
         int b = 20;
         int sum = 0;
+        int divResult = 0;
 
         sum = add(a, b);
+        divResult = div(a, b);
 
         System.out.println("Το αποτέλεσμα είναι: " + sum);
     }
